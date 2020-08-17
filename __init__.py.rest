@@ -1,0 +1,2 @@
+The __init__.py contains the Linear class and it cannot work.
+It was the main class of 'equation'.
